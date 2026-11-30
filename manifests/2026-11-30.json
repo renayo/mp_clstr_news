@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-30",
+ "created_at": "2026-11-30T12:56:51+00:00",
+ "started_at": "2026-11-30T12:07:12+00:00",
+ "registration_version": "0.3",
+ "collector": {
+  "package_version": "0.3.0",
+  "git_sha": "58d164e9e1060e9d9631dc8656d01bd9cc863a30",
+  "runner": "github-actions"
+ },
+ "complete": true,
+ "stop_reason": null,
+ "files": {
+  "raw/situations/2026-11-30_relevance.jsonl": "baa437043fbdd98c45f0af2402b5e4c597083c8cf8821ae553050a72f6077fd4",
+  "raw/situations/2026-11-30_recent.jsonl": "8ddb401009bbe3744810d902a1784155cc31988602335bde4a82c994440aa634",
+  "raw/timelines/2026-11-30.jsonl": "f2b304dc2a026f31268aa48fd2077b74c783e8a8942ed684cecd9d1ef462f78b",
+  "raw/search/2026-11-30.jsonl": "8196f09d39ec2cf0daf33c87fecca859e7886a20d341eaa5cabd5e3809c394c3",
+  "raw/errors/2026-11-30.jsonl": "43f8e5cd21c72496e0496337b091e3b1ea4e68c8def90ddb40f1f557899b4656"
+ },
+ "prev_manifest": "2026-11-29.json",
+ "prev_manifest_sha256": "0a53510273e258a56d2d7d217c876f35c4ab10a7f719ecf7a4eb0a3063457a39",
+ "quality": {
+  "layer_a": {
+   "pages": {
+    "relevance": 48,
+    "recent": 48
+   },
+   "situations": {
+    "relevance": 2392,
+    "recent": 2392
+   },
+   "ok": {
+    "relevance": true,
+    "recent": true
+   },
+   "cursor_unexhausted": {
+    "relevance": false,
+    "recent": false
+   },
+   "errors": [],
+   "error_classes": {},
+   "n_errors": 0,
+   "census_size": 2392
+  },
+  "layer_b": {
+   "situations_fetched": 2391,
+   "census_size": 2392,
+   "pages": 2417,
+   "clusters_in_window": 2522,
+   "workers": 5,
+   "retired": [
+    "a370ae3c-55e7-4804-855d-ef2c3df0d0b1"
+   ],
+   "moved": {},
+   "deferred": [],
+   "errors": [
+    "B/a370ae3c-55e7-4804-855d-ef2c3df0d0b1: HTTP 404 from situations/a370ae3c-55e7-4804-855d-ef2c3df0d0b1: {\"error\":{\"code\":\"not_found\",\"message\":\"No situation with that id or slug.\"}}"
+   ],
+   "n_errors": 1,
+   "error_classes": {
+    "404": 1
+   },
+   "stopped_early": false,
+   "n_eligible": 2391,
+   "unfetched": 0,
+   "allowed_failures": 48,
+   "coverage": 1.0,
+   "coverage_ok": true,
+   "invariant_ok": true,
+   "ok": true
+  },
+  "cohort": 0,
+  "layer_c": {
+   "cohort_size": 225,
+   "searched": 225,
+   "successful_searches": 225,
+   "second_pages": 0,
+   "truncated": [],
+   "missing": [],
+   "deferred": [],
+   "workers": 5,
+   "backfill": {
+    "queued": 0,
+    "attempted": 0,
+    "done": [],
+    "missing": []
+   },
+   "errors": [],
+   "n_errors": 0,
+   "error_classes": {},
+   "stop_reason": null,
+   "ok": true
+  },
+  "stop_reason": null,
+  "halted": null,
+  "layers_ok": {
+   "a": true,
+   "b": true,
+   "c": true
+  },
+  "elapsed_seconds": 2979.3,
+  "requests": {
+   "attempts": 2739,
+   "searches": 225,
+   "successful_searches": 225,
+   "rate_limited_429": 0,
+   "backoff_seconds": 0.0,
+   "errors_by_status": {
+    "404": 1
+   }
+  },
+  "quota": {
+   "limit-day": "5000",
+   "limit-minute": "60",
+   "remaining-day": "2271",
+   "seen_at": "2026-11-30T12:56:51+00:00",
+   "limit-search": "250",
+   "remaining-search": "25"
+  }
+ }
+}
