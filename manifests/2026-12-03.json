@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-03",
+ "created_at": "2026-12-03T12:52:42+00:00",
+ "started_at": "2026-12-03T12:08:43+00:00",
+ "registration_version": "0.3",
+ "collector": {
+  "package_version": "0.3.0",
+  "git_sha": "dc8bace61cf4064932978a455016cbb9decd075b",
+  "runner": "github-actions"
+ },
+ "complete": true,
+ "stop_reason": null,
+ "files": {
+  "raw/situations/2026-12-03_relevance.jsonl": "f7e0b44d7ecae535a64d15def1df16257a1674a0be23f91a6da24ed73fab41e9",
+  "raw/situations/2026-12-03_recent.jsonl": "2aa2cba726d15824abf235b93c98628396e7ff8c23d93f8a2e36902f73bc7fb6",
+  "raw/timelines/2026-12-03.jsonl": "314b2d13866b746a39437c5ac25fcb7c26d424a9c5785c8261eae116394ad30b",
+  "raw/search/2026-12-03.jsonl": "b92498bbb25b31b0264b12510806b7540328fedf4a12c389341020d78f3cc83c",
+  "raw/errors/2026-12-03.jsonl": "c276e678fab340e0a4c236f30a211f9f7d370333d857940ec9301ec897abbf40"
+ },
+ "prev_manifest": "2026-12-02.json",
+ "prev_manifest_sha256": "278d9591bce9ff7451776cf02de59f8bcc7aec90beb83321f4f0e3e6129d6de7",
+ "quality": {
+  "layer_a": {
+   "pages": {
+    "relevance": 42,
+    "recent": 42
+   },
+   "situations": {
+    "relevance": 2085,
+    "recent": 2089
+   },
+   "ok": {
+    "relevance": true,
+    "recent": true
+   },
+   "cursor_unexhausted": {
+    "relevance": false,
+    "recent": false
+   },
+   "errors": [],
+   "error_classes": {},
+   "n_errors": 0,
+   "census_size": 2089
+  },
+  "layer_b": {
+   "situations_fetched": 2087,
+   "census_size": 2089,
+   "pages": 2115,
+   "clusters_in_window": 2217,
+   "workers": 5,
+   "retired": [
+    "c3c895b4-4779-4574-8568-6e7422302e9e",
+    "957f3e70-4b75-46fb-923a-877100b6f97c"
+   ],
+   "moved": {},
+   "deferred": [],
+   "errors": [
+    "B/c3c895b4-4779-4574-8568-6e7422302e9e: HTTP 404 from situations/c3c895b4-4779-4574-8568-6e7422302e9e: {\"error\":{\"code\":\"not_found\",\"message\":\"No situation with that id or slug.\"}}",
+    "B/957f3e70-4b75-46fb-923a-877100b6f97c: HTTP 404 from situations/957f3e70-4b75-46fb-923a-877100b6f97c: {\"error\":{\"code\":\"not_found\",\"message\":\"No situation with that id or slug.\"}}"
+   ],
+   "n_errors": 2,
+   "error_classes": {
+    "404": 2
+   },
+   "stopped_early": false,
+   "n_eligible": 2087,
+   "unfetched": 0,
+   "allowed_failures": 42,
+   "coverage": 1.0,
+   "coverage_ok": true,
+   "invariant_ok": true,
+   "ok": true
+  },
+  "cohort": 3,
+  "layer_c": {
+   "cohort_size": 224,
+   "searched": 224,
+   "successful_searches": 224,
+   "second_pages": 0,
+   "truncated": [],
+   "missing": [],
+   "deferred": [],
+   "workers": 5,
+   "backfill": {
+    "queued": 0,
+    "attempted": 0,
+    "done": [],
+    "missing": []
+   },
+   "errors": [],
+   "n_errors": 0,
+   "error_classes": {},
+   "stop_reason": null,
+   "ok": true
+  },
+  "stop_reason": null,
+  "halted": null,
+  "layers_ok": {
+   "a": true,
+   "b": true,
+   "c": true
+  },
+  "elapsed_seconds": 2638.2,
+  "requests": {
+   "attempts": 2426,
+   "searches": 224,
+   "successful_searches": 224,
+   "rate_limited_429": 0,
+   "backoff_seconds": 2.0,
+   "errors_by_status": {
+    "404": 2,
+    "None": 1
+   }
+  },
+  "quota": {
+   "limit-day": "5000",
+   "limit-minute": "60",
+   "remaining-day": "2601",
+   "seen_at": "2026-12-03T12:52:42+00:00",
+   "limit-search": "250",
+   "remaining-search": "26"
+  }
+ }
+}
