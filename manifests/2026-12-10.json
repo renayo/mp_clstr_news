@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-10",
+ "created_at": "2026-12-10T12:52:35+00:00",
+ "started_at": "2026-12-10T12:08:22+00:00",
+ "registration_version": "0.3",
+ "collector": {
+  "package_version": "0.3.0",
+  "git_sha": "ba4c85bd2f53b85868d2ca383eaa2cbc1fef52cd",
+  "runner": "github-actions"
+ },
+ "complete": true,
+ "stop_reason": null,
+ "files": {
+  "raw/situations/2026-12-10_relevance.jsonl": "f4911150b837e3c305e926eb57526469e57683d5e748f3d4957630579ae039a7",
+  "raw/situations/2026-12-10_recent.jsonl": "4cc992b84bf23b503536eaa4d8f6eeffda7ddaf642a5692266df80a08d5547a6",
+  "raw/timelines/2026-12-10.jsonl": "cad5b172ab6b6348816e2d43ea323b8f681dc8d741f01be1b13fd5a892fce14a",
+  "raw/search/2026-12-10.jsonl": "4d0ea3deb247fc702072a19cc05f83bc632ee6008d8a698158df10adf192a5a0",
+  "raw/errors/2026-12-10.jsonl": "e881c826f8e09b5902f4534a461df3e5fc66c007fa35f63328f4def687d3b001"
+ },
+ "prev_manifest": "2026-12-09.json",
+ "prev_manifest_sha256": "641fad644cf147e8020520b04ae71f223ac0f74706936701ca618b47b1c22c0d",
+ "quality": {
+  "layer_a": {
+   "pages": {
+    "relevance": 42,
+    "recent": 42
+   },
+   "situations": {
+    "relevance": 2060,
+    "recent": 2060
+   },
+   "ok": {
+    "relevance": true,
+    "recent": true
+   },
+   "cursor_unexhausted": {
+    "relevance": false,
+    "recent": false
+   },
+   "errors": [],
+   "error_classes": {},
+   "n_errors": 0,
+   "census_size": 2060
+  },
+  "layer_b": {
+   "situations_fetched": 2058,
+   "census_size": 2060,
+   "pages": 2078,
+   "clusters_in_window": 2165,
+   "workers": 5,
+   "retired": [
+    "8a026587-e3f9-44c0-ae71-ce86b2599132",
+    "a5c0fd91-37ed-417f-ba28-f3c0ece8edb5"
+   ],
+   "moved": {},
+   "deferred": [],
+   "errors": [
+    "B/8a026587-e3f9-44c0-ae71-ce86b2599132: HTTP 404 from https://clstr.news/cluster/ecuador-authorities-find-crocodiles-allegedly-used-by-gang-to-dispose-of-victims: {\"error\":{\"code\":\"not_found\",\"message\":\"Unknown API endpoint. See https://clstr.news/developers.\"}}",
+    "B/a5c0fd91-37ed-417f-ba28-f3c0ece8edb5: HTTP 404 from situations/a5c0fd91-37ed-417f-ba28-f3c0ece8edb5: {\"error\":{\"code\":\"not_found\",\"message\":\"No situation with that id or slug.\"}}"
+   ],
+   "n_errors": 2,
+   "error_classes": {
+    "404": 2
+   },
+   "stopped_early": false,
+   "n_eligible": 2058,
+   "unfetched": 0,
+   "allowed_failures": 42,
+   "coverage": 1.0,
+   "coverage_ok": true,
+   "invariant_ok": true,
+   "ok": true
+  },
+  "cohort": 0,
+  "layer_c": {
+   "cohort_size": 225,
+   "searched": 225,
+   "successful_searches": 225,
+   "second_pages": 0,
+   "truncated": [],
+   "missing": [],
+   "deferred": [],
+   "workers": 5,
+   "backfill": {
+    "queued": 0,
+    "attempted": 0,
+    "done": [],
+    "missing": []
+   },
+   "errors": [],
+   "n_errors": 0,
+   "error_classes": {},
+   "stop_reason": null,
+   "ok": true
+  },
+  "stop_reason": null,
+  "halted": null,
+  "layers_ok": {
+   "a": true,
+   "b": true,
+   "c": true
+  },
+  "elapsed_seconds": 2652.3,
+  "requests": {
+   "attempts": 2390,
+   "searches": 225,
+   "successful_searches": 225,
+   "rate_limited_429": 0,
+   "backoff_seconds": 0.0,
+   "errors_by_status": {
+    "404": 3
+   }
+  },
+  "quota": {
+   "limit-day": "5000",
+   "limit-minute": "60",
+   "remaining-day": "2635",
+   "seen_at": "2026-12-10T12:52:35+00:00",
+   "limit-search": "250",
+   "remaining-search": "25"
+  }
+ }
+}
