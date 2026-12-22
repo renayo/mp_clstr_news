@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-22",
+ "created_at": "2026-12-22T12:48:57+00:00",
+ "started_at": "2026-12-22T12:05:56+00:00",
+ "registration_version": "0.3",
+ "collector": {
+  "package_version": "0.3.0",
+  "git_sha": "b2c90c5e56569e4baad0ce238fcc5ffe629f38c3",
+  "runner": "github-actions"
+ },
+ "complete": true,
+ "stop_reason": null,
+ "files": {
+  "raw/situations/2026-12-22_relevance.jsonl": "36379cbfc222b5a4f126d7dfc782509219af65c23a0e16dd27577978324a0b61",
+  "raw/situations/2026-12-22_recent.jsonl": "46df2b353f57c8557a35611d5d02740648fa13a3ada597eba6eec52ae9864803",
+  "raw/timelines/2026-12-22.jsonl": "56450caad6cd4a4f370ca8a9309b55451c7ce049a0b6cab51bc6a02806e8910b",
+  "raw/search/2026-12-22.jsonl": "150572e3f3cfd0018ad16ec8dce906e9accf299aa4f4951cffe0e12ee7ad9c0a"
+ },
+ "prev_manifest": "2026-12-21.json",
+ "prev_manifest_sha256": "de19722f5715cbc40cd7eb61b1c2324723475393d59ea3e686ad79348ad19c36",
+ "quality": {
+  "layer_a": {
+   "pages": {
+    "relevance": 42,
+    "recent": 42
+   },
+   "situations": {
+    "relevance": 2055,
+    "recent": 2055
+   },
+   "ok": {
+    "relevance": true,
+    "recent": true
+   },
+   "cursor_unexhausted": {
+    "relevance": false,
+    "recent": false
+   },
+   "errors": [],
+   "error_classes": {},
+   "n_errors": 0,
+   "census_size": 2055
+  },
+  "layer_b": {
+   "situations_fetched": 2055,
+   "census_size": 2055,
+   "pages": 2066,
+   "clusters_in_window": 2154,
+   "workers": 5,
+   "retired": [],
+   "moved": {},
+   "deferred": [],
+   "errors": [],
+   "n_errors": 0,
+   "error_classes": {},
+   "stopped_early": false,
+   "n_eligible": 2055,
+   "unfetched": 0,
+   "allowed_failures": 42,
+   "coverage": 1.0,
+   "coverage_ok": true,
+   "invariant_ok": true,
+   "ok": true
+  },
+  "cohort": 2,
+  "layer_c": {
+   "cohort_size": 224,
+   "searched": 224,
+   "successful_searches": 224,
+   "second_pages": 0,
+   "truncated": [],
+   "missing": [],
+   "deferred": [],
+   "workers": 5,
+   "backfill": {
+    "queued": 0,
+    "attempted": 0,
+    "done": [],
+    "missing": []
+   },
+   "errors": [],
+   "n_errors": 0,
+   "error_classes": {},
+   "stop_reason": null,
+   "ok": true
+  },
+  "stop_reason": null,
+  "halted": null,
+  "layers_ok": {
+   "a": true,
+   "b": true,
+   "c": true
+  },
+  "elapsed_seconds": 2580.8,
+  "requests": {
+   "attempts": 2374,
+   "searches": 224,
+   "successful_searches": 224,
+   "rate_limited_429": 0,
+   "backoff_seconds": 0.0,
+   "errors_by_status": {}
+  },
+  "quota": {
+   "limit-day": "5000",
+   "limit-minute": "60",
+   "remaining-day": "2654",
+   "seen_at": "2026-12-22T12:48:57+00:00",
+   "limit-search": "250",
+   "remaining-search": "26"
+  }
+ }
+}
