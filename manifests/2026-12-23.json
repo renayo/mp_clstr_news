@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-23",
+ "created_at": "2026-12-23T12:47:24+00:00",
+ "started_at": "2026-12-23T12:06:28+00:00",
+ "registration_version": "0.3",
+ "collector": {
+  "package_version": "0.3.0",
+  "git_sha": "8118685ddec9a308ac98a44b94107b8446a30774",
+  "runner": "github-actions"
+ },
+ "complete": true,
+ "stop_reason": null,
+ "files": {
+  "raw/situations/2026-12-23_relevance.jsonl": "dafc44337da647f74e02ac2b4f1691357725e81d7c1f1bb156f0e9f691c5fee3",
+  "raw/situations/2026-12-23_recent.jsonl": "9992cf27971af292bad92f81c36bd25601847a391c3afdc105a758c0fa541855",
+  "raw/timelines/2026-12-23.jsonl": "f03756cc7e04854cd41a4fb3fc0d24c3481bff571b2fd81e82c61701a144d5df",
+  "raw/search/2026-12-23.jsonl": "74a9bc1c4191d5f56ee17be86e67bb371be6d7d9577b8009b50d7a830f433b54",
+  "raw/errors/2026-12-23.jsonl": "12dcafbcd7f9a5404bfa16ca9c199ed8c9e2b008c13f837cfd98352ede6b79e7"
+ },
+ "prev_manifest": "2026-12-22.json",
+ "prev_manifest_sha256": "593500e4ce024489e80de4447eae7439f19a07451d8993f30f3ecc9ab2b63ff0",
+ "quality": {
+  "layer_a": {
+   "pages": {
+    "relevance": 38,
+    "recent": 38
+   },
+   "situations": {
+    "relevance": 1866,
+    "recent": 1866
+   },
+   "ok": {
+    "relevance": true,
+    "recent": true
+   },
+   "cursor_unexhausted": {
+    "relevance": false,
+    "recent": false
+   },
+   "errors": [],
+   "error_classes": {},
+   "n_errors": 0,
+   "census_size": 1866
+  },
+  "layer_b": {
+   "situations_fetched": 1863,
+   "census_size": 1866,
+   "pages": 1885,
+   "clusters_in_window": 1955,
+   "workers": 5,
+   "retired": [
+    "ff61a7d7-b0ec-4f3d-b60a-8965fc2dca20",
+    "eb55871f-a23c-441a-946a-9e07f7162ea3",
+    "e7ebc6cf-c9bd-4cb5-bbba-a434e3a5b677"
+   ],
+   "moved": {},
+   "deferred": [],
+   "errors": [
+    "B/ff61a7d7-b0ec-4f3d-b60a-8965fc2dca20: HTTP 404 from situations/ff61a7d7-b0ec-4f3d-b60a-8965fc2dca20: {\"error\":{\"code\":\"not_found\",\"message\":\"No situation with that id or slug.\"}}",
+    "B/eb55871f-a23c-441a-946a-9e07f7162ea3: HTTP 404 from situations/eb55871f-a23c-441a-946a-9e07f7162ea3: {\"error\":{\"code\":\"not_found\",\"message\":\"No situation with that id or slug.\"}}",
+    "B/e7ebc6cf-c9bd-4cb5-bbba-a434e3a5b677: HTTP 404 from situations/e7ebc6cf-c9bd-4cb5-bbba-a434e3a5b677: {\"error\":{\"code\":\"not_found\",\"message\":\"No situation with that id or slug.\"}}"
+   ],
+   "n_errors": 3,
+   "error_classes": {
+    "404": 3
+   },
+   "stopped_early": false,
+   "n_eligible": 1863,
+   "unfetched": 0,
+   "allowed_failures": 38,
+   "coverage": 1.0,
+   "coverage_ok": true,
+   "invariant_ok": true,
+   "ok": true
+  },
+  "cohort": 3,
+  "layer_c": {
+   "cohort_size": 224,
+   "searched": 224,
+   "successful_searches": 224,
+   "second_pages": 0,
+   "truncated": [],
+   "missing": [],
+   "deferred": [],
+   "workers": 5,
+   "backfill": {
+    "queued": 0,
+    "attempted": 0,
+    "done": [],
+    "missing": []
+   },
+   "errors": [],
+   "n_errors": 0,
+   "error_classes": {},
+   "stop_reason": null,
+   "ok": true
+  },
+  "stop_reason": null,
+  "halted": null,
+  "layers_ok": {
+   "a": true,
+   "b": true,
+   "c": true
+  },
+  "elapsed_seconds": 2455.2,
+  "requests": {
+   "attempts": 2193,
+   "searches": 224,
+   "successful_searches": 224,
+   "rate_limited_429": 0,
+   "backoff_seconds": 10.0,
+   "errors_by_status": {
+    "404": 3,
+    "None": 5
+   }
+  },
+  "quota": {
+   "limit-day": "5000",
+   "limit-minute": "60",
+   "remaining-day": "2810",
+   "seen_at": "2026-12-23T12:47:23+00:00",
+   "limit-search": "250",
+   "remaining-search": "26"
+  }
+ }
+}
